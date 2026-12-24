@@ -4,17 +4,17 @@
 A browser-only CSV reconciliation prototype for comparing two operational exports, identifying exceptions and producing review reports. It uses deterministic rules rather than an unsubstantiated AI claim.
 
 ## Verified evidence
-- Local working copy: 21 unit tests pass, 0 fail.
-- Synthetic benchmark: 10,000 records on each side reconciled with 10,000 matches in approximately 201 ms in one local runtime.
-- GitHub branch contains the hardened reconciliation module and an additional edge-case test file.
-- Vercel Git deployment status reported success for commit e670511f585628cc3e69914d1ea9ee0bb32e424a.
-- README, security limitations, buyer brief and technical diligence documentation are present.
+- The current GitHub reconciliation module is covered by 23 test cases; all 23 passed in a local Node.js test run against the current committed module snapshot.
+- Synthetic benchmark previously reconciled 10,000 records on each side with 10,000 matches in approximately 201 ms in one local runtime. This is a single synthetic benchmark, not a performance guarantee.
+- GitHub contains the application source, reconciliation module, test suite, CI workflow, README and security/diligence documentation.
+- Vercel Git deployment status was previously reported successful for commit e670511f585628cc3e69914d1ea9ee0bb32e424a. The current public app has not been independently verified in a browser.
 
-## Source synchronization caveat
-The local working archive includes a fuller UI and 21-test suite. The GitHub branch currently has 13 tests and an earlier, smaller UI implementation. The local UI and full local test suite have not yet been completely synchronized to GitHub. Reconcile these source versions before presenting the repository as a single canonical buyer deliverable.
+## Remaining source and release work
+The earlier local working archive contained a fuller UI than the smaller interface currently committed to GitHub. That fuller UI is not available in the current working runtime for a verified source-to-source synchronization. The GitHub repository should therefore be treated as the canonical committed source until the fuller UI is recovered, reviewed and committed deliberately. Do not assume the archive and repository are identical.
 
 ## Not yet verified
-- Clean local dependency install, lockfile and reproducible production build.
+- Clean dependency installation, a committed lockfile and reproducible production build.
+- Successful GitHub Actions run for the latest commit.
 - Public app rendering and complete browser acceptance tests.
 - Independent security review, dependency audit and secret scan.
 - Authentication, authorization, tenant isolation and secure backend persistence.
