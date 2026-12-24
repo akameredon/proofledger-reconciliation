@@ -3,12 +3,13 @@
 A checked item must be backed by retained evidence such as command output, test reports, deployment IDs, scan reports or a signed review.
 
 ## Source and reproducibility
-- [x] GitHub repository contains application and test files.
-- [x] Local parser/reconciliation test suite runs.
+- [x] GitHub repository contains application, reconciliation and test files.
+- [x] Current committed reconciliation test suite contains 23 cases; all passed in a local Node.js run against the current committed module snapshot.
 - [ ] Pin direct and transitive dependencies.
 - [ ] Generate and commit a lockfile from a clean install.
 - [ ] Verify clean production build in CI.
-- [ ] Add CI gates for tests, build and dependency scanning.
+- [x] CI workflow configured for tests and production build.
+- [ ] Verify successful CI run for latest commit.
 - [ ] Verify repository history and contributor provenance.
 
 ## Functional verification
@@ -30,7 +31,7 @@ A checked item must be backed by retained evidence such as command output, test 
 - [ ] Independent penetration test before production financial-data use.
 
 ## Deployment and operations
-- [ ] Vercel build status independently verified.
+- [ ] Vercel build status independently verified for the latest commit.
 - [ ] Public URL and core workflow verified in a real browser.
 - [ ] Production domain and deployment ownership confirmed.
 - [ ] Error monitoring, uptime monitoring and alerting configured.
@@ -43,5 +44,5 @@ A checked item must be backed by retained evidence such as command output, test 
 - [ ] Customer discovery and willingness-to-pay evidence collected.
 - [ ] Commercial terms and asset inventory prepared for buyer review.
 
-## Current local evidence
-The latest local test run reports 21 passing tests and 0 failures. A synthetic 10,000-row-per-side reconciliation run matched all 10,000 rows in approximately 201 ms in one local runtime. These are local results, not a production build, browser acceptance test, independent security assessment or market validation.
+## Current evidence
+The latest local test run reported 23 passing tests and 0 failures against a copy of the current committed reconciliation module. The earlier synthetic 10,000-row-per-side run matched all 10,000 rows in approximately 201 ms in one local runtime. These are local results, not a production build, browser acceptance test, independent security assessment or market validation.
