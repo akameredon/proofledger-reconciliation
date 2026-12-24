@@ -22,12 +22,11 @@ npm run build
 ```
 
 ## Current verification status
-- Local working-copy unit tests: 21 passing, 0 failing.
-- GitHub branch currently contains 13 tests (7 existing plus 6 hardening tests); synchronizing the complete local test suite remains open.
-- Synthetic 10,000-row-per-side benchmark: 10,000/10,000 matched in approximately 201 ms in one local runtime. This is a single synthetic benchmark, not a performance guarantee.
-- Vercel Git deployment check: success for commit e670511f585628cc3e69914d1ea9ee0bb32e424a; the public page has not been independently verified in a browser.
-- Local production build: not verified because dependencies are not installed in the local environment.
-- Browser acceptance tests and independent security assessment: not completed.
+- The committed reconciliation test suite contains 23 test cases; all 23 passed in a local Node.js test run against the current committed reconciliation module snapshot.
+- Synthetic 10,000-row-per-side benchmark previously matched 10,000/10,000 records in approximately 201 ms in one local runtime. This is a single synthetic benchmark, not a performance guarantee.
+- GitHub Actions CI workflow is configured to run tests and a production build on pushes and pull requests. A completed CI run for the latest commit has not yet been verified.
+- Vercel Git deployment status was previously reported successful for commit e670511f585628cc3e69914d1ea9ee0bb32e424a; the current public page has not been independently verified in a browser.
+- A clean production build, full browser acceptance tests and independent security assessment have not been completed.
 
 ## Important limitations
 This is an early, local-first MVP prototype, not a production financial system. It has no authentication, authorization, server database, multi-user workspaces, tenant isolation, private cloud file storage, server-side audit trail, cloud backup, bank integrations or payment processing. Browser local storage is not an access-control boundary and can be edited or deleted by the user. Activity history is not tamper-proof.
