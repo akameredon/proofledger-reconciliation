@@ -27,8 +27,8 @@ npm run build
 ```
 
 ## Current verification status
-- Unit tests: 15 passing in the current local source workspace.
-- 10,000-row synthetic reconciliation benchmark: 10,000/10,000 matched in approximately 201 ms in the current local runtime. This is a single synthetic benchmark, not a performance guarantee.
+- Unit tests: 21 passing in the current local source workspace.
+- Synthetic 10,000-row-per-side benchmark: 10,000/10,000 matched in approximately 201 ms in one local runtime. This is a single synthetic benchmark, not a performance guarantee.
 - Production build: not verified; dependencies are not installed in the current local environment.
 - Public deployment: not independently verified.
 - Browser acceptance tests and independent security assessment: not completed.
