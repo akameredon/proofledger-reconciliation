@@ -17,20 +17,16 @@ Requirements: Node.js 20+ and npm.
 ```bash
 npm install
 npm run dev
-```
-
-Run tests and build:
-
-```bash
 npm test
 npm run build
 ```
 
 ## Current verification status
-- Unit tests: 21 passing in the current local source workspace.
+- Local working-copy unit tests: 21 passing, 0 failing.
+- GitHub branch currently contains 13 tests (7 existing plus 6 hardening tests); synchronizing the complete local test suite remains open.
 - Synthetic 10,000-row-per-side benchmark: 10,000/10,000 matched in approximately 201 ms in one local runtime. This is a single synthetic benchmark, not a performance guarantee.
-- Production build: not verified; dependencies are not installed in the current local environment.
-- Public deployment: not independently verified.
+- Vercel Git deployment check: success for commit e670511f585628cc3e69914d1ea9ee0bb32e424a; the public page has not been independently verified in a browser.
+- Local production build: not verified because dependencies are not installed in the local environment.
 - Browser acceptance tests and independent security assessment: not completed.
 
 ## Important limitations
@@ -41,4 +37,4 @@ Do not use real customer, personal, regulated or sensitive financial data in a p
 ## Commercial / acquisition diligence
 No revenue, customer contracts, active users, production deployments, security certification or independent code audit are claimed. Before a commercial sale or licence, verify authorship and chain of title, contractor contributions, dependency and asset licences, trademark clearance, domain rights and third-party code or generated assets. No sale, licence, exclusivity or ownership transfer is granted by this repository.
 
-See SECURITY.md and ACQUISITION_READINESS.md.
+See SECURITY.md, ACQUISITION_READINESS.md and TECHNICAL_DUE_DILIGENCE.md.
